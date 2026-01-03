@@ -120,11 +120,11 @@ body {
 }
 
 @utility banner-text-responsive {
-  @apply text-[68px] sm:text-[118px] md:text-[126px] lg:text-[152px] leading-9 sm:leading-16 lg:leading-20;
+  @apply text-[58px] sm:text-[96px] md:text-[102px] lg:text-[124px] leading-9 sm:leading-16 lg:leading-20;
 }
 
 @utility value-text-responsive {
-  @apply text-2xl md:text-[26px] lg:text-[32px];
+  @apply text-2xl md:text-[26px] lg:text-[28px];
 }
 
 @utility marquee-text-responsive {
