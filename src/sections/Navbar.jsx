@@ -34,7 +34,7 @@ function Navbar() {
           duration: 0.5,
           ease: 'power2.out',
         },
-        '<'
+        '<',
       )
       .to(
         contactRef.current,
@@ -44,7 +44,7 @@ function Navbar() {
           duration: 0.5,
           ease: 'power2.out',
         },
-        '<+0.2'
+        '<+0.2',
       );
 
     iconTl.current = gsap
@@ -63,7 +63,7 @@ function Navbar() {
           duration: 0.3,
           ease: 'power2.inOut',
         },
-        '<'
+        '<',
       );
   }, []);
 
@@ -112,7 +112,7 @@ function Navbar() {
                   {section}
                 </Link>
               </div>
-            )
+            ),
           )}
         </div>
         <div
@@ -129,15 +129,16 @@ function Navbar() {
             <p className='tracking-wider text-white-50'>Social Media</p>
             <div className='flex flex-col flex-wrap md:flex-row gap-x-2'>
               {socials.map((social, index) => (
-                <div
+                <a
                   key={index}
                   href={social.href}
+                  target='_blank'
                   className='text-sm leading-loose tracking-widest uppercase hover:text-white transition-colors duration-300'
                 >
                   {'{ '}
                   {social.name}
                   {' }'}
-                </div>
+                </a>
               ))}
             </div>
           </div>
