@@ -18,7 +18,7 @@ export const servicesData = [
       },
     ],
   },
-  {
+  /* {
     title: 'DevOps & Cloud Solutions',
     description:
       "Deploying software shouldn't be a gamble. I automate infrastructure, enforce security, and leverage cloud platforms (AWS/Azure) to keep your app running smoothly—24/7, at any scale.",
@@ -55,7 +55,7 @@ export const servicesData = [
         description: '(SSR, Metadata, Structured Data)',
       },
     ],
-  },
+  }, */
   {
     title: 'Web & Mobile Apps',
     description:
@@ -80,66 +80,66 @@ export const servicesData = [
 export const projects = [
   {
     id: 1,
-    name: 'Mobile Accessories E-commerce',
-    description:
-      'An online store specializing in phone accessories including cases, chargers, cables, and power banks with MagSafe compatibility.',
-    href: '',
-    image: '/assets/projects/mobile-accessories-store.jpg',
-    bgImage: '/assets/backgrounds/blanket.jpg',
+    name: 'Recipe Book App',
+    // description:
+    //   'An online store specializing in phone accessories including cases, chargers, cables, and power banks with MagSafe compatibility.',
+    href: 'https://forkify-recipe-books.netlify.app/',
+    image: '/assets/projects/work-1.png',
+    // bgImage: '/assets/backgrounds/blanket.jpg',
     frameworks: [
-      { id: 1, name: 'React' },
-      { id: 2, name: 'Next.js' },
-      { id: 3, name: 'Node.js' },
-      { id: 4, name: 'MongoDB' },
-      { id: 5, name: 'Tailwind CSS' },
+      { id: 1, name: 'JavaScript' },
+      // { id: 2, name: 'Next.js' },
+      // { id: 3, name: 'Node.js' },
+      // { id: 4, name: 'MongoDB' },
+      // { id: 5, name: 'Tailwind CSS' },
     ],
   },
   {
     id: 2,
-    name: 'Plant Shop E-commerce',
-    description:
-      'An online store specializing in rare and decorative plants with a clean, user-friendly interface.',
-    href: '',
-    image: '/assets/projects/plant-shop.jpg',
-    bgImage: '/assets/backgrounds/curtains.jpg',
+    name: 'Bank Transaction App',
+    // description:
+    //   'An online store specializing in rare and decorative plants with a clean, user-friendly interface.',
+    href: 'https://abdulrafayb.github.io/bank-application-website/',
+    image: '/assets/projects/work-3.png',
+    // bgImage: '/assets/backgrounds/curtains.jpg',
     frameworks: [
       { id: 1, name: 'React' },
-      { id: 2, name: 'Next.js' },
-      { id: 3, name: 'Stripe API' },
-      { id: 4, name: 'Tailwind CSS' },
+      // { id: 2, name: 'Next.js' },
+      // { id: 3, name: 'Stripe API' },
+      // { id: 4, name: 'Tailwind CSS' },
     ],
   },
   {
     id: 3,
-    name: 'Apple Tech Marketplace',
-    description:
-      'An e-commerce platform for Apple products and accessories with deals and category filtering.',
-    href: '',
-    image: '/assets/projects/apple-tech-store.jpg',
-    bgImage: '/assets/backgrounds/map.jpg',
+    name: 'Movie Watchlist App',
+    // description:
+    //   'An e-commerce platform for Apple products and accessories with deals and category filtering.',
+    href: 'https://react-dynamic-movie-watchlist.netlify.app/',
+    image: '/assets/projects/work-4.png',
+    // bgImage: '/assets/backgrounds/map.jpg',
     frameworks: [
-      { id: 1, name: 'Blazor' },
-      { id: 2, name: 'ASP.NET Core' },
-      { id: 3, name: 'SQL Server' },
-      { id: 4, name: 'Bootstrap' },
+      { id: 1, name: 'React' },
+      // { id: 2, name: 'ASP.NET Core' },
+      // { id: 3, name: 'SQL Server' },
+      // { id: 4, name: 'Bootstrap' },
     ],
   },
   {
     id: 4,
-    name: 'Electronics & Gadgets Store',
-    description:
-      'A multi-category online shop featuring electronics, home appliances, and gaming gear with special offers.',
-    href: '',
-    image: '/assets/projects/electronics-store.jpg',
-    bgImage: '/assets/backgrounds/poster.jpg',
+    name: 'WorldWise SPA',
+    // description:
+    //   'A multi-category online shop featuring electronics, home appliances, and gaming gear with special offers.',
+    href: 'https://react-worldwise-spa.netlify.app/',
+    image: '/assets/projects/work-2.png',
+    // bgImage: '/assets/backgrounds/poster.jpg',
     frameworks: [
-      { id: 1, name: 'Vue.js' },
-      { id: 2, name: 'Laravel' },
-      { id: 3, name: 'MySQL' },
-      { id: 4, name: 'SCSS' },
+      { id: 1, name: 'React' },
+      // { id: 2, name: 'Laravel' },
+      // { id: 3, name: 'MySQL' },
+      // { id: 4, name: 'SCSS' },
     ],
   },
-  {
+  /* {
     id: 5,
     name: 'Home Decor Marketplace',
     description:
@@ -153,8 +153,8 @@ export const projects = [
       { id: 3, name: 'GraphQL' },
       { id: 4, name: 'Material UI' },
     ],
-  },
-  {
+  }, */
+  /* {
     id: 6,
     name: 'Digital Game Store',
     description:
@@ -168,7 +168,7 @@ export const projects = [
       { id: 3, name: 'MongoDB' },
       { id: 4, name: 'Chakra UI' },
     ],
-  },
+  }, */
 ];
 
 export const socials = [
